@@ -1,0 +1,40 @@
+<Window x:Class="DeskNotice.Views.OverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        ResizeMode="NoResize"
+        SizeToContent="WidthAndHeight"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True">
+    <Window.Template>
+        <ControlTemplate TargetType="Window">
+            <ContentPresenter />
+        </ControlTemplate>
+    </Window.Template>
+    <Border x:Name="RootBorder"
+            Background="Transparent"
+            Padding="10,6"
+            MouseLeftButtonDown="RootBorder_MouseLeftButtonDown">
+        <StackPanel Orientation="Vertical">
+            <TextBlock x:Name="NoticeTextBlock"
+                       TextWrapping="NoWrap"
+                       TextAlignment="Right"
+                       HorizontalAlignment="Right"
+                       TextOptions.TextFormattingMode="Ideal"
+                       TextOptions.TextRenderingMode="Auto" />
+            <TextBlock x:Name="SubtitleTextBlock"
+                       TextWrapping="NoWrap"
+                       TextAlignment="Right"
+                       HorizontalAlignment="Right"
+                       Margin="0,6,0,0"
+                       Visibility="Collapsed"
+                       TextOptions.TextFormattingMode="Ideal"
+                       TextOptions.TextRenderingMode="Auto" />
+        </StackPanel>
+    </Border>
+</Window>

@@ -1,0 +1,85 @@
+name: Build and Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. v1.0.0)'
+        required: true
+        default: 'v1.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Resolve release tag
+        id: ver
+        shell: pwsh
+        run: |
+          $tag = if ("${{ github.event_name }}" -eq "workflow_dispatch") { "${{ inputs.tag }}".Trim() } else { "${{ github.ref_name }}" }
+          if ([string]::IsNullOrWhiteSpace($tag)) {
+            throw "Release tag cannot be empty."
+          }
+          "tag=$tag" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+
+      - name: Publish Self-Contained (Win x64)
+        run: >
+          dotnet publish DeskNotice/DeskNotice.csproj
+          -c Release
+          -f net8.0-windows
+          -r win-x64
+          --self-contained true
+          -o publish/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-standalone
+
+      - name: Publish Lite Single-File (Win x64, No Runtime)
+        run: >
+          dotnet publish DeskNotice/DeskNotice.csproj
+          -c Release
+          -f net8.0-windows
+          -r win-x64
+          --self-contained false
+          -o publish/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-lite
+
+      - name: Prepare release executables
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path release-assets | Out-Null
+          Copy-Item "publish/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-standalone/DeskNotice.exe" "release-assets/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-standalone.exe" -Force
+          Copy-Item "publish/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-lite/DeskNotice.exe" "release-assets/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-net8-lite.exe" -Force
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: ${{ steps.ver.outputs.tag }}
+          generate_release_notes: true
+          body: |
+            ## DeskNotice ${{ steps.ver.outputs.tag }}
+
+            Windows 桌面透明置顶文字提示工具（基于 WPF + Fluent Design）。
+
+            ![DeskNotice 效果预览](https://raw.githubusercontent.com/${{ github.repository }}/${{ steps.ver.outputs.tag }}/snapshots/snapshot1.jpg)
+
+            ### 📦 下载说明
+            - `DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-standalone.exe`：**独立单文件版**（内置 .NET 运行时，下载后双击直接运行，推荐）。
+            - `DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-net8-lite.exe`：**轻量单文件版**（不含 .NET 运行时，体积更小，需本机已安装 [.NET 8.0+ Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)）。
+          files: |
+            release-assets/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-standalone.exe
+            release-assets/DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-net8-lite.exe

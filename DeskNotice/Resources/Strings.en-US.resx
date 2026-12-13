@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="AppTitleFormat" xml:space="preserve"><value>DeskNotice - Desktop Notice v{0}</value></data>
+  <data name="NavNotice" xml:space="preserve"><value>Notices</value></data>
+  <data name="NavSettings" xml:space="preserve"><value>Settings</value></data>
+
+  <data name="NoticeListTitle" xml:space="preserve"><value>Notice List</value></data>
+  <data name="NoticeListHint" xml:space="preserve"><value>Click to switch</value></data>
+  <data name="DeleteItemTooltip" xml:space="preserve"><value>Delete item</value></data>
+  <data name="EmptyListTitle" xml:space="preserve"><value>No notices yet</value></data>
+  <data name="EmptyListSubtitle" xml:space="preserve"><value>Auto-saved when window closes</value></data>
+  <data name="BlankPreview" xml:space="preserve"><value>(Blank)</value></data>
+
+  <data name="MainTitleLabel" xml:space="preserve"><value>Main Title</value></data>
+  <data name="MainTitlePlaceholder" xml:space="preserve"><value>Enter main notice text (supports multi-line)...</value></data>
+  <data name="SubtitleLabel" xml:space="preserve"><value>Subtitle (optional, shown below main title)</value></data>
+  <data name="AlignLabel" xml:space="preserve"><value>Align:</value></data>
+  <data name="AlignLeft" xml:space="preserve"><value>Left</value></data>
+  <data name="AlignCenter" xml:space="preserve"><value>Center</value></data>
+  <data name="AlignRight" xml:space="preserve"><value>Right</value></data>
+  <data name="SubtitlePlaceholder" xml:space="preserve"><value>Enter subtitle / notes (leave blank to hide, supports multi-line)...</value></data>
+
+  <data name="TabMainStyle" xml:space="preserve"><value>Title Style</value></data>
+  <data name="TabSubStyle" xml:space="preserve"><value>Subtitle Style</value></data>
+  <data name="FontLabel" xml:space="preserve"><value>Font Family</value></data>
+  <data name="SubFontLabel" xml:space="preserve"><value>Subtitle Font Family</value></data>
+  <data name="FontWeightLabel" xml:space="preserve"><value>Font Weight</value></data>
+  <data name="SubFontWeightLabel" xml:space="preserve"><value>Subtitle Weight</value></data>
+  <data name="FontSizeLabel" xml:space="preserve"><value>Font Size (default 64, max 400)</value></data>
+  <data name="SubFontSizeLabel" xml:space="preserve"><value>Subtitle Size (default 40, max 300)</value></data>
+  <data name="ColorLabel" xml:space="preserve"><value>Text Color</value></data>
+  <data name="SubColorLabel" xml:space="preserve"><value>Subtitle Color</value></data>
+  <data name="OpacityLabel" xml:space="preserve"><value>Opacity (default 100%)</value></data>
+  <data name="SubOpacityLabel" xml:space="preserve"><value>Subtitle Opacity (default 100%)</value></data>
+
+  <data name="WeightNormal" xml:space="preserve"><value>Normal</value></data>
+  <data name="WeightMedium" xml:space="preserve"><value>Medium</value></data>
+  <data name="WeightSemiBold" xml:space="preserve"><value>SemiBold</value></data>
+  <data name="WeightBold" xml:space="preserve"><value>Bold</value></data>
+  <data name="WeightExtraBold" xml:space="preserve"><value>ExtraBold</value></data>
+
+  <data name="PositionTitle" xml:space="preserve"><value>Position</value></data>
+  <data name="PositionQuickTitle" xml:space="preserve"><value>1. Quick Snap Presets</value></data>
+  <data name="PositionQuickDesc" xml:space="preserve"><value>Click the 3x3 grid to snap to an edge or center (28px margin on edges)</value></data>
+  <data name="PositionDragTitle" xml:space="preserve"><value>2. Free Dragging</value></data>
+  <data name="PositionDragDesc" xml:space="preserve"><value>Turn off "Click-Through" below to drag the overlay text freely to any screen</value></data>
+  <data name="TargetScreenLabel" xml:space="preserve"><value>Target Display:</value></data>
+  <data name="PosTopLeft" xml:space="preserve"><value>TL</value></data>
+  <data name="PosTopCenter" xml:space="preserve"><value>TC</value></data>
+  <data name="PosTopRight" xml:space="preserve"><value>TR</value></data>
+  <data name="PosMiddleLeft" xml:space="preserve"><value>ML</value></data>
+  <data name="PosCenter" xml:space="preserve"><value>C</value></data>
+  <data name="PosMiddleRight" xml:space="preserve"><value>MR</value></data>
+  <data name="PosBottomLeft" xml:space="preserve"><value>BL</value></data>
+  <data name="PosBottomCenter" xml:space="preserve"><value>BC</value></data>
+  <data name="PosBottomRight" xml:space="preserve"><value>BR</value></data>
+
+  <data name="PosNameTopLeft" xml:space="preserve"><value>Top Left</value></data>
+  <data name="PosNameTopCenter" xml:space="preserve"><value>Top Center</value></data>
+  <data name="PosNameTopRight" xml:space="preserve"><value>Top Right (Default)</value></data>
+  <data name="PosNameMiddleLeft" xml:space="preserve"><value>Middle Left</value></data>
+  <data name="PosNameCenter" xml:space="preserve"><value>Center</value></data>
+  <data name="PosNameMiddleRight" xml:space="preserve"><value>Middle Right</value></data>
+  <data name="PosNameBottomLeft" xml:space="preserve"><value>Bottom Left</value></data>
+  <data name="PosNameBottomCenter" xml:space="preserve"><value>Bottom Center</value></data>
+  <data name="PosNameBottomRight" xml:space="preserve"><value>Bottom Right</value></data>
+  <data name="PositionStatusCustomFormat" xml:space="preserve"><value>Current: {0} · Custom ({1:0}, {2:0})</value></data>
+  <data name="PositionStatusPresetFormat" xml:space="preserve"><value>Current: {0} · {1}</value></data>
+
+  <data name="ScreenPrimaryDefault" xml:space="preserve"><value>Primary Display</value></data>
+  <data name="ScreenPrimaryFormat" xml:space="preserve"><value>Display {0} (Primary)</value></data>
+  <data name="ScreenIndexedFormat" xml:space="preserve"><value>Display {0}</value></data>
+
+  <data name="BehaviorShowTitle" xml:space="preserve"><value>Show Overlay Text</value></data>
+  <data name="BehaviorShowDesc" xml:space="preserve"><value>Toggle visibility of the desktop notice overlay (synced with tray menu)</value></data>
+  <data name="BehaviorTopmostTitle" xml:space="preserve"><value>Always on Top</value></data>
+  <data name="BehaviorTopmostDesc" xml:space="preserve"><value>Keep notice text above all other windows (synced with tray menu)</value></data>
+  <data name="BehaviorClickThroughTitle" xml:space="preserve"><value>Click-Through</value></data>
+  <data name="BehaviorClickThroughDesc" xml:space="preserve"><value>Let mouse clicks pass through the text; turn off to drag and reposition</value></data>
+  <data name="NoticeFooterHint" xml:space="preserve"><value>All changes take effect live and auto-save to the list on close</value></data>
+  <data name="BtnClose" xml:space="preserve"><value>Close</value></data>
+
+  <data name="SettingsPageTitle" xml:space="preserve"><value>Settings</value></data>
+  <data name="SettingsPageSubtitle" xml:space="preserve"><value>Manage appearance theme, UI language, update source policy, and local config</value></data>
+  <data name="SectionAppearance" xml:space="preserve"><value>Appearance &amp; Language</value></data>
+  <data name="ThemeTitle" xml:space="preserve"><value>App Theme</value></data>
+  <data name="ThemeDesc" xml:space="preserve"><value>Switch between Light and Dark mode (or follow Windows system theme)</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Light</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Dark</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Follow System</value></data>
+  <data name="LanguageTitle" xml:space="preserve"><value>Display Language</value></data>
+  <data name="LanguageDesc" xml:space="preserve"><value>Switch the language of the settings UI and system tray menu immediately</value></data>
+  <data name="LangChinese" xml:space="preserve"><value>简体中文</value></data>
+  <data name="LangEnglish" xml:space="preserve"><value>English</value></data>
+  <data name="LangSystem" xml:space="preserve"><value>Follow System</value></data>
+
+  <data name="SectionUpdate" xml:space="preserve"><value>Version &amp; Updates</value></data>
+  <data name="PkgStandalone" xml:space="preserve"><value>Standalone</value></data>
+  <data name="PkgLite" xml:space="preserve"><value>Lite</value></data>
+  <data name="CurrentVersionFormat" xml:space="preserve"><value>Current version: v{0} ({1})</value></data>
+  <data name="UpdateStatusIdle" xml:space="preserve"><value>Click "Check Updates" to look for a newer release</value></data>
+  <data name="UpdateStatusChecking" xml:space="preserve"><value>Checking for updates...</value></data>
+  <data name="UpdateStatusAvailableFormat" xml:space="preserve"><value>Update available: {0}{1} · Source: {2}</value></data>
+  <data name="UpdateStatusLatestFormat" xml:space="preserve"><value>You are up to date ({0} · {1})</value></data>
+  <data name="UpdateStatusCheckFailedFormat" xml:space="preserve"><value>Update check failed: {0}</value></data>
+  <data name="UpdateStatusNoAsset" xml:space="preserve"><value>No matching installer asset found, opening releases page...</value></data>
+  <data name="UpdateStatusCannotReplaceFormat" xml:space="preserve"><value>{0}, opening releases page...</value></data>
+  <data name="UpdateStatusDownloadingFormat" xml:space="preserve"><value>Downloading {0} ({1:0}%)...</value></data>
+  <data name="UpdateStatusApplying" xml:space="preserve"><value>Download complete, replacing executable and restarting...</value></data>
+  <data name="UpdateStatusFailedFormat" xml:space="preserve"><value>Update failed: {0}</value></data>
+  <data name="BtnInstallUpdate" xml:space="preserve"><value>Update Now</value></data>
+  <data name="BtnCheckUpdate" xml:space="preserve"><value>Check Updates</value></data>
+  <data name="BtnReleasePage" xml:space="preserve"><value>Releases</value></data>
+  <data name="BtnReleasePageTooltip" xml:space="preserve"><value>Open release page in browser</value></data>
+  <data name="UpdateSourceTitle" xml:space="preserve"><value>Update Source Policy</value></data>
+  <data name="UpdateSourceDesc" xml:space="preserve"><value>Prefer GitHub Releases and automatically fall back to alternate source if unreachable</value></data>
+  <data name="UpdateModeAuto" xml:space="preserve"><value>Auto (GitHub + Alternate)</value></data>
+  <data name="UpdateModeGitHub" xml:space="preserve"><value>GitHub Only</value></data>
+  <data name="UpdateModeFallback" xml:space="preserve"><value>Alternate Source Only (LAN)</value></data>
+  <data name="FallbackUrlLabel" xml:space="preserve"><value>Alternate Update URL</value></data>
+
+  <data name="ConfigFileTitle" xml:space="preserve"><value>Local Configuration File</value></data>
+  <data name="BtnOpenDirectory" xml:space="preserve"><value>Open Folder</value></data>
+  <data name="BtnBackToNotice" xml:space="preserve"><value>Back to Notices</value></data>
+
+  <data name="TrayOpenMain" xml:space="preserve"><value>Open Main Window</value></data>
+  <data name="TrayShowOverlay" xml:space="preserve"><value>Show Overlay Text</value></data>
+  <data name="TrayHideOverlay" xml:space="preserve"><value>Hide Overlay Text</value></data>
+  <data name="TrayAlwaysTopmost" xml:space="preserve"><value>Always on Top</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Exit</value></data>
+  <data name="TrayTooltipDefault" xml:space="preserve"><value>DeskNotice - Desktop Notice</value></data>
+  <data name="TrayTooltipVisible" xml:space="preserve"><value>DeskNotice - Desktop Notice (Visible)</value></data>
+  <data name="TrayTooltipHidden" xml:space="preserve"><value>DeskNotice - Desktop Notice (Hidden)</value></data>
+
+  <data name="UpdateSourceFallbackName" xml:space="preserve"><value>Alternate Source</value></data>
+  <data name="ErrExePathUnavailable" xml:space="preserve"><value>Unable to locate the current executable path</value></data>
+  <data name="ErrDebugModeReplace" xml:space="preserve"><value>Running in debug host mode; please update via published builds</value></data>
+  <data name="ErrDirUnavailable" xml:space="preserve"><value>Unable to locate the application directory</value></data>
+  <data name="ErrNoWritePermission" xml:space="preserve"><value>No write permission in the application folder; please download manually</value></data>
+  <data name="ErrInvalidFallbackUrl" xml:space="preserve"><value>Please enter a valid alternate update URL (e.g. http://192.168.65.9:8090).</value></data>
+  <data name="ErrEmptyGitHubResponse" xml:space="preserve"><value>GitHub Release response was empty.</value></data>
+  <data name="ErrEmptyFallbackResponse" xml:space="preserve"><value>Alternate update source response was empty.</value></data>
+  <data name="ErrInvalidDownloadUrl" xml:space="preserve"><value>No valid package download URL was found.</value></data>
+  <data name="ErrUpdateFileMissing" xml:space="preserve"><value>Downloaded update file does not exist.</value></data>
+  <data name="ErrInvalidFileSize" xml:space="preserve"><value>Downloaded update file is incomplete or invalid in size.</value></data>
+  <data name="ErrInvalidPeHeader" xml:space="preserve"><value>Downloaded file is not a valid Windows executable.</value></data>
+</root>
