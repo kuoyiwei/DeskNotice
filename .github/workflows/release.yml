@@ -75,8 +75,6 @@ jobs:
 
             Windows 桌面透明置顶文字提示工具（基于 WPF + Fluent Design）。
 
-            ![DeskNotice 效果预览](https://raw.githubusercontent.com/${{ github.repository }}/${{ steps.ver.outputs.tag }}/snapshots/snapshot1.jpg)
-
             ### 📦 下载说明
             - `DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-standalone.exe`：**独立单文件版**（内置 .NET 运行时，下载后双击直接运行，推荐）。
             - `DeskNotice-${{ steps.ver.outputs.tag }}-win-x64-net8-lite.exe`：**轻量单文件版**（不含 .NET 运行时，体积更小，需本机已安装 [.NET 8.0+ Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)）。

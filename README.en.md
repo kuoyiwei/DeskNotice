@@ -6,21 +6,17 @@ A lightweight Windows always-on-top transparent desktop notice & reminder overla
 
 ## Snapshots
 
-**Dark Mode (Notice Editor + History List + Desktop Overlay)**
+**Main Window & Desktop Overlay (Notice List + Style Editor + Positioning)**
 
-![DeskNotice Dark Mode & Desktop Overlay Snapshot](snapshots/snapshot1.jpg)
+![DeskNotice English Main Window & Desktop Overlay](snapshots/main-en.jpg)
 
-**Light Mode (Notice Editor + Desktop Overlay)**
+**Application Settings (Theme, Language & Update Source Policy)**
 
-![DeskNotice Light Mode & Desktop Overlay Snapshot](snapshots/snapshot2.jpg)
-
-**Application Settings (Theme, Language & Update Policy)**
-
-![DeskNotice Settings & Update Configuration Snapshot](snapshots/snapshot4.jpg)
+![DeskNotice English Settings Page](snapshots/settings-en.jpg)
 
 **System Tray Icon & Context Menu**
 
-![DeskNotice System Tray Menu Snapshot](snapshots/snapshot3.jpg)
+![DeskNotice English System Tray Context Menu](snapshots/tray-en.jpg)
 
 ## Key Features
 
@@ -88,10 +84,12 @@ DeskNotice/
 │   ├── pocketbase-collections.json# PocketBase v0.23+ collection import schema
 │   └── update-config.json         # Client update source template (GitHub + LAN fallback)
 ├── snapshots/
-│   ├── snapshot1.jpg              # Dark mode main UI & overlay snapshot
-│   ├── snapshot2.jpg              # Light mode main UI & overlay snapshot
-│   ├── snapshot3.jpg              # System tray icon & context menu snapshot
-│   └── snapshot4.jpg              # Application settings & update config snapshot
+│   ├── main-zh.jpg                # Chinese main window & overlay snapshot
+│   ├── main-en.jpg                # English main window & overlay snapshot
+│   ├── settings-zh.jpg            # Chinese settings page snapshot
+│   ├── settings-en.jpg            # English settings page snapshot
+│   ├── tray-zh.jpg                # Chinese system tray menu snapshot
+│   └── tray-en.jpg                # English system tray menu snapshot
 ├── DeskNotice/
 │   ├── Assets/                    # App icons (app.ico, icon.png)
 │   ├── Models/

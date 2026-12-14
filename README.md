@@ -6,21 +6,17 @@
 
 ## 界面快照
 
-**深色模式（主界面 + 提示列表 + 桌面悬浮效果）**
+**主界面与桌面悬浮效果（提示列表 + 样式编辑 + 位置控制）**
 
-![DeskNotice 深色模式与桌面置顶效果快照](snapshots/snapshot1.jpg)
+![DeskNotice 中文主界面与桌面悬浮效果](snapshots/main-zh.jpg)
 
-**浅色模式（主界面 + 桌面悬浮效果）**
+**应用设置（外观主题 + 界面语言 + 检查更新与备用源策略）**
 
-![DeskNotice 浅色模式与桌面置顶效果快照](snapshots/snapshot2.jpg)
-
-**应用设置（外观主题 + 检查更新与备用源策略）**
-
-![DeskNotice 应用设置与更新配置快照](snapshots/snapshot4.jpg)
+![DeskNotice 中文应用设置页](snapshots/settings-zh.jpg)
 
 **系统托盘图标与右键菜单**
 
-![DeskNotice 系统托盘右键菜单快照](snapshots/snapshot3.jpg)
+![DeskNotice 中文系统托盘右键菜单](snapshots/tray-zh.jpg)
 
 ## 核心功能
 
@@ -88,10 +84,12 @@ DeskNotice/
 │   ├── pocketbase-collections.json# PocketBase v0.23+ 一键导入建表配置
 │   └── update-config.json         # 客户端更新源配置模板（默认 GitHub + PocketBase 兜底）
 ├── snapshots/
-│   ├── snapshot1.jpg              # 深色模式主界面与桌面悬浮效果快照
-│   ├── snapshot2.jpg              # 浅色模式主界面与桌面悬浮效果快照
-│   ├── snapshot3.jpg              # 系统托盘图标与右键菜单快照
-│   └── snapshot4.jpg              # 应用设置与更新配置快照
+│   ├── main-zh.jpg                # 中文主界面与桌面悬浮效果快照
+│   ├── main-en.jpg                # 英文主界面与桌面悬浮效果快照
+│   ├── settings-zh.jpg            # 中文应用设置页快照
+│   ├── settings-en.jpg            # 英文应用设置页快照
+│   ├── tray-zh.jpg                # 中文系统托盘右键菜单快照
+│   └── tray-en.jpg                # 英文系统托盘右键菜单快照
 ├── DeskNotice/
 │   ├── Assets/                    # 应用图标资源 (app.ico, icon.png)
 │   ├── Models/
